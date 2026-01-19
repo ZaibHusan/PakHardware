@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./Setting.css";
 import axios from "axios";
-import api from "../../../../FrontEnd/src/Appcontext/api.js";
+import api from "../../Appcontext/api.js";
 import { toast } from "react-toastify";
 
 export default function StoreSettings() {
