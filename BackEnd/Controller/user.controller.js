@@ -282,7 +282,6 @@ export const UserContact = async (req, res) => {
     try {
         const { name, email, phone, message } = req.body;
 
-        // ================= VALIDATION =================
         if (!name || !email || !phone || !message) {
             return res.status(400).json({
                 success: false,
@@ -292,7 +291,6 @@ export const UserContact = async (req, res) => {
 
         const year = new Date().getFullYear();
 
-        // ================= USER AUTO REPLY =================
         const userTemplatePath = path.join(
             process.cwd(),
             "emails",
@@ -306,7 +304,6 @@ export const UserContact = async (req, res) => {
         userHtml = userHtml.replace(/{{message}}/g, message);
         userHtml = userHtml.replace(/{{year}}/g, year);
 
-        // ================= ADMIN EMAIL =================
         const adminTemplatePath = path.join(
             process.cwd(),
             "emails",
