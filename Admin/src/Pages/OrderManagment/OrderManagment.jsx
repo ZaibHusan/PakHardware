@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import "./OrderManagment.css"
-import api from '../../../../FrontEnd/src/Appcontext/api.js'
+import api from '../../Appcontext/Api.js'
 import { useEffect } from 'react'
 import { toast } from 'react-toastify'
 import ProgressLoader from '../../Components/ProgressLoader/ProgressLoader.jsx'
