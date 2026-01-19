@@ -17,10 +17,17 @@ dotenv.config()
 connectDB()
 app.use(express.json())
 app.use(cookieParser())
+
+
 app.use(cors({
-    origin: ["http://localhost:5173","https://pak-hardware-front-end.vercel.app", "http://localhost:5174"],
+    origin: [
+        "http://localhost:5173",
+        "http://localhost:5174",
+        "https://pak-hardware-front-ffiubw8pc-zaibhusans-projects.vercel.app"
+    ],
     credentials: true
-}))
+}));
+
 
 
 
