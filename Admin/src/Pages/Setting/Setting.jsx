@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./Setting.css";
-import api from "../../Appcontext/api.js";
+import api from "../../Appcontext/Api.js";
 import { toast } from "react-toastify";
 
 export default function StoreSettings() {

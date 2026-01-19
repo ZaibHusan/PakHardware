@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./UserManagment.css";
-import api from "../../Appcontext/api.js";
+import api from "../../Appcontext/Api.js";
 import { toast } from "react-toastify";
 import { assets } from "../../assets/index.js";
 
