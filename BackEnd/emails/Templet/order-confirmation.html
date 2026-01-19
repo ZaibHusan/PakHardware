@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Order Confirmation - Pak Hardware</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f4f6; font-family:Arial, Helvetica, sans-serif;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3f4f6; padding:15px 0;">
+    <tr>
+      <td align="center">
+
+        <table width="100%" cellpadding="0" cellspacing="0" style="max-width:600px; background:#ffffff; border-radius:10px; overflow:hidden;">
+
+          <!-- HEADER -->
+          <tr>
+            <td style="background:#de322c; padding:18px 15px; text-align:center;">
+              <h1 style="color:#ffffff; margin:0; font-size:20px; letter-spacing:1px;">
+                PAK HARDWARE
+              </h1>
+              <p style="color:#ffecec; margin:5px 0 0; font-size:13px;">
+                Quality Tools & Hardware Store
+              </p>
+            </td>
+          </tr>
+
+          <!-- BODY -->
+          <tr>
+            <td style="padding:20px 16px;">
+
+              <h2 style="margin:0 0 8px; color:#111827; font-size:18px;">
+                Thank you for your order, {{name}}
+              </h2>
+
+              <p style="margin:0 0 14px; color:#374151; line-height:1.6; font-size:14px;">
+                Your order <strong>#{{orderId}}</strong> has been placed successfully.  
+                We are preparing your items and will notify you once your package is on the way.
+              </p>
+
+              <!-- ORDER INFO -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin:16px 0; border-collapse:collapse;">
+                <tr>
+                  <td style="padding:6px 0; color:#6b7280; font-size:13px;">Order Number</td>
+                  <td style="padding:6px 0; color:#111827; font-size:13px; text-align:right;"><strong>{{orderId}}</strong></td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0; color:#6b7280; font-size:13px;">Payment Method</td>
+                  <td style="padding:6px 0; color:#111827; font-size:13px; text-align:right;">{{paymentMethod}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0; color:#6b7280; font-size:13px;">Order Date</td>
+                  <td style="padding:6px 0; color:#111827; font-size:13px; text-align:right;">{{orderDate}}</td>
+                </tr>
+              </table>
+
+              <!-- DELIVERY DETAILS -->
+              <h3 style="margin:20px 0 8px; color:#111827; font-size:16px;">
+                Delivery Details
+              </h3>
+
+              <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse; background:#f9fafb; border-radius:6px;">
+                <tr>
+                  <td style="padding:10px; font-size:13px; color:#111827; line-height:1.6;">
+                    <strong>{{name}}</strong><br>
+                    {{phone}}<br>
+                    {{addressLine1}}<br>
+                    {{city}}, {{state}}<br>
+                    {{country}}
+                  </td>
+                </tr>
+              </table>
+
+              <!-- ORDER ITEMS -->
+              <h3 style="margin:22px 0 8px; color:#111827; font-size:16px;">
+                Order Items
+              </h3>
+
+              <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse; border:1px solid #e5e7eb; border-radius:6px; overflow:hidden;">
+                <thead>
+                  <tr style="background:#f3f4f6;">
+                    <th align="left" style="padding:10px; font-size:13px; color:#374151;">Product</th>
+                    <th align="center" style="padding:10px; font-size:13px; color:#374151;">Qty</th>
+                    <th align="right" style="padding:10px; font-size:13px; color:#374151;">Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {{items}}
+                </tbody>
+              </table>
+
+              <!-- TOTALS -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:18px; border-collapse:collapse;">
+                <tr>
+                  <td style="padding:6px 0; color:#6b7280; font-size:13px;">Subtotal</td>
+                  <td style="padding:6px 0; color:#111827; font-size:13px; text-align:right;">Rs {{subTotal}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0; color:#6b7280; font-size:13px;">Delivery Fee</td>
+                  <td style="padding:6px 0; color:#111827; font-size:13px; text-align:right;">Rs {{deliveryFee}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0; color:#111827; font-size:15px;"><strong>Total Payment</strong></td>
+                  <td style="padding:10px 0; color:#de322c; font-size:15px; text-align:right;"><strong>Rs {{totalAmount}}</strong></td>
+                </tr>
+              </table>
+
+              <!-- NOTE -->
+              <p style="margin:20px 0 0; color:#6b7280; font-size:12px; line-height:1.6;">
+                If you selected Cash on Delivery, please keep the payment ready at the time of delivery.
+                Our courier partner may contact you to confirm your address.
+              </p>
+
+              <p style="margin:12px 0 0; color:#6b7280; font-size:12px;">
+                Need help? Contact us at <strong>support@pakhardware.com</strong>
+              </p>
+
+              <p style="margin:20px 0 0; color:#374151; font-size:13px;">
+                Regards,<br>
+                <strong>Pakistan Hardware Team</strong>
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- FOOTER -->
+          <tr>
+            <td style="background:#f3f4f6; padding:12px; text-align:center; font-size:11px; color:#9ca3af;">
+              © {{year}} Pakistan Hardware. All rights reserved.<br>
+              This is an automated email. Please do not reply.
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

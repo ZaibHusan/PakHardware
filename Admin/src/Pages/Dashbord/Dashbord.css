@@ -1,0 +1,173 @@
+.Dashbord {
+  width: 100%;
+  min-height: 100vh;
+  padding: 10px;
+  background: linear-gradient(180deg, #f1f5f9 0%, #e8edf3 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.Dashbord header {
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.header-left p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-profile {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #f97316;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header-right h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* ================= HERO GRID ================= */
+
+.dashbord-hero {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+/* ================= MAIN SECTION ================= */
+
+.Dashbord main {
+  display: grid;
+  grid-template-columns: 2.2fr 1.2fr;
+  gap: 20px;
+}
+
+/* Graph container */
+.sales-graph {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ffffff, #fff7f2);
+  border-radius: 5px;
+  padding: 10px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+
+/* Recent Orders container */
+.recent-order {
+  background: #ffffff;
+  border-radius: 10px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ================= FOOTER ================= */
+
+.Dashbord footer {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  min-height: 120px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* Placeholder style until you plug your component */
+.Dashbord footer>div {
+  background: #f1f5f9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1200px) {
+
+
+  .Dashbord main {
+    grid-template-columns: 1fr;
+  }
+
+  .Dashbord footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+@media (max-width: 600px) {
+
+  .Dashbord header {
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+
+  .header-left h1 {
+    font-size: 1.5rem;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .dashbord-hero {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .header-right {
+    align-self: flex-end;
+  }
+
+  .Dashbord footer {
+    grid-template-columns: 1fr;
+  }
+}

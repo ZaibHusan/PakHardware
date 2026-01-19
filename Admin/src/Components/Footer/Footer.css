@@ -1,0 +1,70 @@
+.dashboard-footer {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* Footer cards */
+.footer-card {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-card:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Smaller text */
+.footer-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.footer-value {
+  font-size: 22px;
+  font-weight: 800;
+  color: #020617;
+}
+
+/* Trend icon */
+.footer-trend {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-trend span {
+  font-size: 18px;
+}
+
+/* Accent strip */
+.footer-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+}
+
+/* Status colors */
+.footer-card.pending::before { background: #facc15; }
+.footer-card.processing::before { background: #38bdf8; }
+.footer-card.shipped::before { background: #a855f7; }
+.footer-card.delivered::before { background: #22c55e; }
+.footer-card.cancelled::before { background: #ef4444; }

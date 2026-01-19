@@ -1,0 +1,148 @@
+/* ========== BASE ========== */
+.sidebar {
+  width: 70px;
+  height: 100%;
+  background: linear-gradient(180deg, #020617 0%, #0f172a 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.35);
+  position: relative;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  width: 240px;
+}
+
+/* ========== HEADER ========== */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 14px;
+  min-height: 60px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #f97316; /* hardware orange */
+}
+
+.toggle-btn span {
+  font-size: 26px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.toggle-btn span:hover {
+  color: #f97316;
+  transform: scale(1.1);
+}
+
+.sidebar hr {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin: 0 12px 10px;
+}
+
+/* ========== NAV ========== */
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 12px;
+  border-radius: 10px;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.15s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-item span.material-symbols-outlined {
+  font-size: 22px;
+  min-width: 22px;
+}
+
+.nav-text {
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* Hover effect */
+.nav-item:hover {
+  background: rgba(249, 115, 22, 0.15);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+/* Active route */
+.nav-item.active {
+  background: linear-gradient(90deg, rgba(249,115,22,0.28), rgba(249,115,22,0.06));
+  color: #ffffff;
+}
+
+.nav-item.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  width: 4px;
+  height: 80%;
+  background: #f97316;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ========== FOOTER ========== */
+.sidebar-footer {
+  padding: 10px 8px 14px;
+}
+
+.logout {
+  color: #ef4444;
+}
+
+.logout:hover {
+  background: rgba(239,68,68,0.18);
+  color: #ffffff;
+}
+
+/* ========== SMOOTH TEXT FADE ========== */
+.sidebar .nav-text,
+.sidebar .logo {
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.sidebar.open .nav-text,
+.sidebar.open .logo {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+
+  .sidebar.open {
+    position: fixed;
+    width: 80vw;
+  }
+}

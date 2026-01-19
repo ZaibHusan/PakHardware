@@ -1,0 +1,86 @@
+/* Base skeleton animation */
+.skel {
+  background: linear-gradient(
+    90deg,
+    #e6e6e6 25%,
+    #f0f0f0 37%,
+    #e6e6e6 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 8px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* Header skeletons */
+.skel-title {
+  width: 160px;
+  height: 18px;
+  margin-bottom: 8px;
+}
+
+.skel-subtitle {
+  width: 100px;
+  height: 12px;
+}
+
+.skel-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.skel-name {
+  width: 80px;
+  height: 14px;
+}
+
+/* Table rows */
+.skel-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.skel-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+}
+
+.skel-text {
+  width: 140px;
+  height: 14px;
+}
+
+.skel-text.small {
+  width: 80px;
+}
+
+.skel-badge {
+  width: 70px;
+  height: 22px;
+  border-radius: 12px;
+}
+
+.skel-toggle {
+  width: 90px;
+  height: 26px;
+  border-radius: 20px;
+}
+
+.skel-action {
+  width: 60px;
+  height: 30px;
+  border-radius: 8px;
+}

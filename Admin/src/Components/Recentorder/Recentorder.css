@@ -1,0 +1,97 @@
+.recent-order {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  flex-direction: column;
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.recent-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.recent-header span {
+  font-size: 13px;
+  color: #ff6a00;
+  cursor: pointer;
+}
+
+.recent-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recent-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.recent-row.head {
+  padding: 0 12px 6px;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.customer {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.amount {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Status styles */
+.status {
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status.completed {
+  background: #e8f9f1;
+  color: #16a34a;
+}
+
+.status.pending {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.status.cancelled {
+  background: #feecec;
+  color: #dc2626;
+}
+
+
+@media (max-width:500px) {
+  .amount {
+    display: none;
+  }
+  .recent-row.head {
+    display: flex;
+    justify-content: space-between;
+  }
+  .recent-row {
+    display: flex;
+    justify-content: space-between;
+  }
+}
