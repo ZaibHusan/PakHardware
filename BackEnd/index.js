@@ -23,7 +23,9 @@ app.use(cors({
     origin: [
         "http://localhost:5173",
         "http://localhost:5174",
-        "https://pak-hardware-front-ffiubw8pc-zaibhusans-projects.vercel.app"
+        "https://pak-hardware-front-ffiubw8pc-zaibhusans-projects.vercel.app",
+        "https://pakhardwares.com",
+        "https://admin.pakhardwares.com"
     ],
     credentials: true
 }));
