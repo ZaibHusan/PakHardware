@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useForm, useFieldArray } from "react-hook-form";
 import "./AddProduct.css";
 import api from "../../Appcontext/Api.js";
-import FakeProgressBar from "./Fackprogress/Progressbar.jsx";
+import FakeProgressBar from "./Fackprogress/ProgressBar.jsx";
 import { toast } from "react-toastify";
 import { assets } from "../../assets/index.js";
 
